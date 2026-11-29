@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 147
-- cdn: maintenance and dependency updates (2026-11-28 13:19)
+## Sprint 148
+- cdn: maintenance and dependency updates (2026-11-29 09:29)
